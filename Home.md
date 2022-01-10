@@ -9,9 +9,9 @@ Game sprites example:
 ![](https://w7.pngwing.com/pngs/818/430/png-transparent-the-legend-of-zelda-a-link-to-the-past-sprite-game-sprite-3d-computer-graphics-video-game-desktop-wallpaper.png)
 
 List of things that can be interacted:
--Search Bar
--Search Suggestion
--Shortcut
--Bookmark
--Google account button
--Google Image
+* -Search Bar
+* -Search Suggestion
+* -Shortcut
+* -Bookmark
+* -Google account button
+* -Google Image
